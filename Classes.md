@@ -1,0 +1,1 @@
+Classes were used to work with the new window. It has such parameters as: the color of the snake, so that the user himself chooses what color he wants. These classes are in a new window.
