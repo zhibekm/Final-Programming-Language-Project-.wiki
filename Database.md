@@ -1,0 +1,1 @@
+The txt file for the "database" in this project saves the user-defined field size, and even if the field is closed, it will save the size for subsequent newly opened windows.
