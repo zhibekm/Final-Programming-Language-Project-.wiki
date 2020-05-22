@@ -1,0 +1,1 @@
+Having created a new empty project with JavaFX, we first need to import the JavaFX library into this project. Then, edit the startup settings. A lot of labels and text fields are also added to the project, placed in large numbers to manage them using loops.
